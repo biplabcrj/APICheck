@@ -1,0 +1,56 @@
+Path,Present
+"[0].id",PASS
+"[0].name",PASS
+"[0].data.color",PASS
+"[0].data.capacity",PASS
+"[1].id",PASS
+"[1].name",PASS
+"[1].data",FAIL
+"[2].id",PASS
+"[2].name",PASS
+"[2].data.color",PASS
+"[2].data.capacity GB",FAIL
+"[3].id",PASS
+"[3].name",PASS
+"[3].data.price",PASS
+"[3].data.color",PASS
+"[4].id",PASS
+"[4].name",PASS
+"[4].data.price",PASS
+"[4].data.color",PASS
+"[5].id",PASS
+"[5].name",PASS
+"[5].data.generation",PASS
+"[5].data.price",PASS
+"[6].id",PASS
+"[6].name",PASS
+"[6].data.year",PASS
+"[6].data.price",PASS
+"[6].data.CPU model",PASS
+"[6].data.Hard disk size",PASS
+"[7].id",PASS
+"[7].name",PASS
+"[7].data.Strap Colour",FAIL
+"[7].data.Case Size",FAIL
+"[8].id",PASS
+"[8].name",PASS
+"[8].data.Color",FAIL
+"[8].data.Description",FAIL
+"[9].id",PASS
+"[9].name",PASS
+"[9].data.Capacity",FAIL
+"[9].data.Screen size",FAIL
+"[10].id",PASS
+"[10].name",PASS
+"[10].data.Capacity",FAIL
+"[10].data.Screen size",FAIL
+"[11].id",PASS
+"[11].name",PASS
+"[11].data.Generation",FAIL
+"[11].data.Price",FAIL
+"[11].data.Capacity",FAIL
+"[12].id",PASS
+"[12].name",PASS
+"[12].data.Generation",FAIL
+"[12].data.Price",FAIL
+"[12].data.Capacity",FAIL
